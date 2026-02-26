@@ -2654,4 +2654,17 @@
       source_url: "https://www.linkedin.com/company/mem0/"
   categories:
     - "Long-Term Memory"
+
+- project: "8004scan Risk Scorer"
+  project_description: "Open-source smart contract risk scoring agent for EVM chains. Analyzes bytecode patterns, proxy structures, and deployer reputation. Returns a 0-100 risk score via A2A protocol with x402 pay-per-call ($0.10/query in USDC on Base). No API key needed."
+  project_is_open_source: true
+  sources:
+    - source: "github"
+      source_url: "https://github.com/JleviEderer/risk-api"
+    - source: "website"
+      source_url: "https://risk-api.life.conway.tech"
+    - source: "docs"
+      source_url: "https://risk-api.life.conway.tech/openapi.json"
+  categories:
+    - "AI Agents"
   
